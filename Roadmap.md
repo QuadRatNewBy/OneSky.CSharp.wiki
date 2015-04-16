@@ -2,7 +2,7 @@
 
 ### Prerelease Phase ###
 
-1. Cover *Platform* **Locale** endpoint(s) [Done: 0/1]
+1. <s>Cover *Platform* **Locale** endpoint(s) [Done: 1/1]</s> **[Done]**
 2. Cover *Platform* **Project Group** endpoint(s) [Done: 0/5]
 3. Cover *Platform* **Project Type** endpoint(s) [Done: 0/1]
 4. Cover *Platform* **Project** endpoint(s) [Done: 0/6]
