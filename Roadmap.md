@@ -10,7 +10,7 @@
 6. Cover *Platform* **Import Task** endpoint(s) [Done: 0/2]
 7. Cover *Platform* **Translation** endpoint(s) [Done: 0/4]
 8. Cover *Platform* **Screenshot** endpoint(s) [Done: 0/1]
-9. Cover *Platform* **Quotation** endpoint(s) [Done: 0/1]
+9. <s>Cover *Platform* **Quotation** endpoint(s) [Done: 0/1]</s> **[Done]**
 10. Cover *Platform* **Order** endpoint(s) [Done: 0/3]
 11. Cover *Plugin* **Account** endpoint(s) [Done: 0/3]
 12. Cover *Plugin* **Locale** endpoint(s) [Done: 0/1]
