@@ -8,7 +8,7 @@
 4. <s>Cover *Platform* **Project** endpoint(s) [Done: 6/6]</s> **[Done]**
 5. <s>Cover *Platform* **File** endpoint(s) [Done: 3/3]</s> **[Done]**
 6. <s>Cover *Platform* **Import Task** endpoint(s) [Done: 2/2]</s> **[Done]**
-7. Cover *Platform* **Translation** endpoint(s) [Done: 0/4]
+7. <s>Cover *Platform* **Translation** endpoint(s) [Done: 4/4]</s> **[Done]**
 8. Cover *Platform* **Screenshot** endpoint(s) [Done: 0/1]
 9. <s>Cover *Platform* **Quotation** endpoint(s) [Done: 0/1]</s> **[Done]**
 10. Cover *Platform* **Order** endpoint(s) [Done: 0/3]
