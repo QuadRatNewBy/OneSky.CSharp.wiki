@@ -2,16 +2,16 @@
 
 ### Prerelease Phase ###
 
-1. <s>Cover *Platform* **Locale** endpoint(s) [Done: 1/1]</s> **[Done]**
-2. <s>Cover *Platform* **Project Group** endpoint(s) [Done: 5/5]</s> **[Done]**
-3. <s>Cover *Platform* **Project Type** endpoint(s) [Done: 1/1]</s> **[Done]**
-4. <s>Cover *Platform* **Project** endpoint(s) [Done: 6/6]</s> **[Done]**
-5. <s>Cover *Platform* **File** endpoint(s) [Done: 3/3]</s> **[Done]**
-6. <s>Cover *Platform* **Import Task** endpoint(s) [Done: 2/2]</s> **[Done]**
-7. <s>Cover *Platform* **Translation** endpoint(s) [Done: 4/4]</s> **[Done]**
-8. Cover *Platform* **Screenshot** endpoint(s) [Done: 0/1]
-9. <s>Cover *Platform* **Quotation** endpoint(s) [Done: 0/1]</s> **[Done]**
-10. Cover *Platform* **Order** endpoint(s) [Done: 0/3]
+1. Cover *Platform* **Locale** endpoint(s) **[Done]** <s>[Done: 1/1]</s>
+2. Cover *Platform* **Project Group** endpoint(s) **[Done]** <s>[Done: 5/5]</s>
+3. Cover *Platform* **Project Type** endpoint(s) **[Done]** <s>[Done: 1/1]</s>
+4. Cover *Platform* **Project** endpoint(s) **[Done]** <s>Done: 6/6]</s>
+5. Cover *Platform* **File** endpoint(s) **[Done]** <s>[Done: 3/3]</s>
+6. Cover *Platform* **Import Task** endpoint(s) **[Done]** <s>[Done: 2/2]</s>
+7. Cover *Platform* **Translation** endpoint(s) **[Done]** <s>[Done: 4/4]</s>
+8. Cover *Platform* **Screenshot** endpoint(s) [Done: 0/1] <sup>&times;1</sup>
+9. Cover *Platform* **Quotation** endpoint(s) **[Done]** <s>[Done: 1/1]</s>
+10. Cover *Platform* **Order** endpoint(s) [Done: 0/3] <sup>&times;2</sup>
 11. Cover *Plugin* **Account** endpoint(s) [Done: 0/3]
 12. Cover *Plugin* **Locale** endpoint(s) [Done: 0/1]
 13. Cover *Plugin* **Specialization** endpoint(s) [Done: 0/1]
@@ -19,6 +19,10 @@
 15. Cover *Plugin* **Item** endpoint(s) [Done: 0/3]
 16. Cover *Plugin* **Order** endpoint(s) [Done: 0/5]
 17. Cover *Plugin* **Quotation** endpoint(s) [Done: 0/1]
+
+**&times;1** - Due to complexity of request body endpoint is left for JSON serialization (Release Phase)
+
+**&times;2** - Implemented, but to test all those endpoint one should have some credits on account. (Or contact OneSky administration I guess)
 
 ### Release Phase ###
 
