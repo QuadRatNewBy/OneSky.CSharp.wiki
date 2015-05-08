@@ -18,7 +18,7 @@
 14. Cover *Plugin* **Project** endpoint(s) **[Done]** <s>[Done: 2/2]</s>
 15. Cover *Plugin* **Item** endpoint(s) [Done: 0/3]
 16. Cover *Plugin* **Order** endpoint(s) [Done: 0/5]
-17. Cover *Plugin* **Quotation** endpoint(s) [Done: 0/1]
+17. Cover *Plugin* **Quotation** endpoint(s) **[Done]** <s>[Done: 1/1]</s>
 
 **&times;1** - Due to complexity of request body Screenshot's endpoint is left for JSON serialization (Release Phase)
 
