@@ -45,3 +45,7 @@
 15. Cover *Plugin* **Item** endpoint(s) [Done: 0/3]
 16. Cover *Plugin* **Order** endpoint(s) [Done: 0/5]
 17. Cover *Plugin* **Quotation** endpoint(s) [Done: 0/1]
+
+### Notes ###
+
+1. There is *Language Pair* endpoint (See [branch](https://github.com/onesky/api-documentation-plugin/blob/victor/language-pairs-resource/endpoints/language_pair/GET_language_pairs.md) of *Plugin* documentation). It is not listed as part of any phase but it still will be covered.
