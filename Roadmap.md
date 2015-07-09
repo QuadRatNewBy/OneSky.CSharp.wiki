@@ -39,7 +39,7 @@
 8. Cover *Platform* **Screenshot** endpoint(s) [Done: 0/1]
 9. Cover *Platform* **Quotation** endpoint(s) **[Done]** <s>[Done: 1/1]</s>
 10. Cover *Platform* **Order** endpoint(s) [Done: 0/3]
-11. Cover *Plugin* **Account** endpoint(s) [Done: 0/3]
+11. Cover *Plugin* **Account** endpoint(s) **[Done]** <s>[Done: 3/3]</s>
 12. Cover *Plugin* **Locale** endpoint(s) **[Done]** <s>[Done: 1/1]</s>
 13. Cover *Plugin* **Specialization** endpoint(s) **[Done]** <s>[Done: 1/1]</s>
 14. Cover *Plugin* **Project** endpoint(s) **[Done]** <s>[Done: 2/2]</s>
