@@ -44,6 +44,6 @@
 13. Cover *Plugin* **Specialization** endpoint(s) **[Done]** <s>[Done: 1/1]</s>
 14. Cover *Plugin* **Project** endpoint(s) **[Done]** <s>[Done: 2/2]</s>
 15. Cover *Plugin* **Item** endpoint(s) **[Done]** <s>[Done: 3/3]</s>
-16. Cover *Plugin* **Order** endpoint(s) [Done: 0/5]
+16. Cover *Plugin* **Order** endpoint(s) **[Done]** <s>[Done: 0/5]</s>
 17. Cover *Plugin* **Quotation** endpoint(s) **[Done]** <s>[Done: 1/1]</s>
 18. Cover *Plugin* **Language Pair** endpoint(s) **[Done]** <s>[Done: 1/1]</s>
