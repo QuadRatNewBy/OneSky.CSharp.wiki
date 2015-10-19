@@ -3,6 +3,7 @@
 * [Version Log](Roadmap#version-log)
 * [Planned Versions](Roadmap#planned-versions)
 * [Possible Modifications](Roadmap#possible-modifications)
+* [List of breaking changes](Roadmap/BreakingChanges)
 
 ### Version Log ###
 #### 1.0.0####
