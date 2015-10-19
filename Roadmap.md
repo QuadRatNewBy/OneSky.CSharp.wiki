@@ -1,4 +1,3 @@
-## Roadmap ##
 ### Content ###
 * [Version Log](Roadmap#version-log)
 * [Planned Versions](Roadmap#planned-versions)
@@ -8,6 +7,7 @@
 ### Version Log ###
 #### 1.0.0####
 * Initial release.
+
 #### 1.1.0 ####
 * XML Documentation for Endpoints
 
