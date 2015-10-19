@@ -3,18 +3,16 @@
 * [Version Log](Roadmap#version-log)
 * [Planned Versions](Roadmap#planned-versions)
 * [Possible Modifications](Roadmap#possible-modifications)
-* [List of breaking changes](Roadmap/BreakingChanges)
+* [List of breaking changes](Breaking_Changes)
 
 ### Version Log ###
 #### 1.0.0####
 * Initial release.
+#### 1.1.0 ####
+* XML Documentation for Endpoints
 
 ### Planned Versions ###
 You can participate by looking on list, implementing and creating new pull request.
-#### 1.1.0 ####
-* XML Documentation (public classes and interfaces)
-  * Endpoints
-  * Objects (JSON)
 
 #### 2.0.0 ####
 * Asynchronous methods
