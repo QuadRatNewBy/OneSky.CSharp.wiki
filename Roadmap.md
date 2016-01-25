@@ -8,15 +8,16 @@
 #### 1.0.0####
 * Initial release.
 
-#### 1.1.0 ####
-* XML Documentation for Endpoints
-
 ### Planned Versions ###
 You can participate by looking on list, implementing and creating new pull request.
 
+#### 1.1.0 ####
+* _XML Documentation for Endpoints_ **[Done]**
+
 #### 2.0.0 ####
-* Asynchronous methods
+* JSON dependency removal
 * Multiple framework versions
+* Asynchronous methods
 
 ### Possible Modifications ###
 * F# version
