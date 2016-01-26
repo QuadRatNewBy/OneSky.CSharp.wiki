@@ -5,14 +5,16 @@
 * [List of breaking changes](Breaking Changes)
 
 ### Version Log ###
+#### 1.1.0 ####
+* XML Documentation for Endpoints
+* [Issue #5](https://github.com/QuadRatNewBy/OneSky.CSharp/issues/5) fixed ([Breaking change](https://github.com/QuadRatNewBy/OneSky.CSharp/wiki/Breaking-Changes#100--110))
+* [Issue #6](https://github.com/QuadRatNewBy/OneSky.CSharp/issues/6) fixed ([Breaking change](https://github.com/QuadRatNewBy/OneSky.CSharp/wiki/Breaking-Changes#100--110))
+
 #### 1.0.0####
-* Initial release.
+* Initial release
 
 ### Planned Versions ###
 You can participate by looking on list, implementing and creating new pull request.
-
-#### 1.1.0 ####
-* _XML Documentation for Endpoints_ **[Done]**
 
 #### 2.0.0 ####
 * JSON dependency removal
