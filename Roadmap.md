@@ -5,6 +5,8 @@
 * [List of breaking changes](Breaking Changes)
 
 ### Version Log ###
+#### 1.2.0 ####
+* "Sign" was misspell as "Sing". [Fixed](https://github.com/QuadRatNewBy/OneSky.CSharp/pull/10) ([Breaking change](https://github.com/QuadRatNewBy/OneSky.CSharp/wiki/Breaking-Changes#110--120))
 #### 1.1.0 ####
 * XML Documentation for Endpoints
 * [Issue #5](https://github.com/QuadRatNewBy/OneSky.CSharp/issues/5) fixed ([Breaking change](https://github.com/QuadRatNewBy/OneSky.CSharp/wiki/Breaking-Changes#100--110))
