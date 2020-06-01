@@ -14,7 +14,7 @@
 * [Issue #5](https://github.com/QuadRatNewBy/OneSky.CSharp/issues/5) fixed ([Breaking change](https://github.com/QuadRatNewBy/OneSky.CSharp/wiki/Breaking-Changes#100--110))
 * [Issue #6](https://github.com/QuadRatNewBy/OneSky.CSharp/issues/6) fixed ([Breaking change](https://github.com/QuadRatNewBy/OneSky.CSharp/wiki/Breaking-Changes#100--110))
 
-#### 1.0.0####
+#### 1.0.0 ####
 * Initial release
 
 ### Planned Versions ###
