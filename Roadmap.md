@@ -6,7 +6,7 @@
 
 ### Version Log ###
 #### 1.2.0 ####
-* "Sign" was misspell as "Sing". [Fixed](https://github.com/QuadRatNewBy/OneSky.CSharp/pull/10) ([Breaking change](https://github.com/QuadRatNewBy/OneSky.CSharp/wiki/Breaking-Changes#110--120))
+* "Sign" was misspelled as "Sing". [Fixed](https://github.com/QuadRatNewBy/OneSky.CSharp/pull/10) ([Breaking change](https://github.com/QuadRatNewBy/OneSky.CSharp/wiki/Breaking-Changes#110--120))
 * "Plugin Item" endpoints deprecated to match official documentation ([Issue #7](https://github.com/QuadRatNewBy/OneSky.CSharp/issues/7))
 * Proper disposal of MD5 resources ([Issue #8](https://github.com/QuadRatNewBy/OneSky.CSharp/issues/8))
 #### 1.1.0 ####
